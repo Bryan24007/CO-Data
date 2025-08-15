@@ -1,0 +1,15 @@
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\bin\Debug\Applogin.exe.config
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\bin\Debug\Applogin.exe
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\bin\Debug\Applogin.pdb
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.csproj.AssemblyReference.cache
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.pnlogin.resources
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.Properties.Resources.resources
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.csproj.GenerateResource.cache
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.csproj.CoreCompileInputs.cache
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.exe
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.pdb
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.exe.config
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.MnPrincipal.resources
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.FrmCatCliente.resources
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.PantallaCarga.resources
+C:\Users\bryan\OneDrive\Documentos\Uni\Nueva carpeta\Applogin\Applogin\obj\Debug\Applogin.MnRegistro.resources
